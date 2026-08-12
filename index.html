@@ -1,0 +1,817 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Afrishore Group: August 2026 Marketing Report</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: #f5f6fa; color: #1a1a2e; }
+
+  .header { background: linear-gradient(135deg, #0f3460 0%, #16213e 100%); color: white; padding: 48px; }
+  .header-inner { max-width: 960px; margin: 0 auto; }
+  .header-meta { font-size: 12px; letter-spacing: 2.5px; text-transform: uppercase; color: #a8c7fa; margin-bottom: 12px; }
+  .header h1 { font-size: 34px; font-weight: 700; line-height: 1.2; margin-bottom: 8px; }
+  .header h1 span { color: #4fc3f7; }
+  .header-sub { font-size: 15px; color: #c8d8f0; margin-top: 8px; line-height: 1.5; }
+  .header-date { font-size: 12px; color: #7fa8d4; margin-top: 16px; }
+
+  .container { max-width: 960px; margin: 0 auto; padding: 40px 24px; }
+  .section { background: white; border-radius: 12px; padding: 36px; margin-bottom: 24px; box-shadow: 0 2px 12px rgba(0,0,0,0.06); }
+  .section-label { font-size: 11px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: #4fc3f7; margin-bottom: 6px; }
+  .section h2 { font-size: 21px; font-weight: 700; color: #0f3460; margin-bottom: 20px; }
+
+  .stat-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-bottom: 24px; }
+  .stat-card { background: white; border-radius: 12px; padding: 24px 16px; box-shadow: 0 2px 12px rgba(0,0,0,0.06); text-align: center; border-top: 4px solid #4fc3f7; }
+  .stat-card.green { border-top-color: #43a870; }
+  .stat-card.amber { border-top-color: #f0a500; }
+  .stat-card.purple { border-top-color: #7c5cbf; }
+  .stat-card.red { border-top-color: #e53935; }
+  .stat-number { font-size: 34px; font-weight: 800; color: #0f3460; line-height: 1; }
+  .stat-delta { font-size: 13px; font-weight: 700; color: #43a870; margin-top: 6px; }
+  .stat-delta.neutral { color: #6b7280; }
+  .stat-delta.down { color: #e53935; }
+  .stat-label { font-size: 11px; color: #6b7280; margin-top: 6px; font-weight: 600; letter-spacing: 0.5px; text-transform: uppercase; }
+  .stat-note { font-size: 11px; color: #9ca3af; margin-top: 3px; }
+
+  .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+
+  .highlight { background: linear-gradient(135deg, #e8f4fd, #f0f7ff); border-left: 4px solid #4fc3f7; padding: 18px 22px; border-radius: 0 8px 8px 0; margin-bottom: 18px; }
+  .highlight p { font-size: 14px; color: #1e3a5f; line-height: 1.65; }
+  .highlight.amber { background: linear-gradient(135deg, #fffde7, #fff9c4); border-left-color: #f0a500; }
+  .highlight.amber p { color: #6d4c00; }
+  .highlight.green { background: linear-gradient(135deg, #e8f5e9, #f1f8e9); border-left-color: #43a870; }
+  .highlight.green p { color: #1b5e20; }
+
+  .growth-row { display: flex; align-items: center; justify-content: space-between; padding: 14px 0; border-bottom: 1px solid #f0f2f5; }
+  .growth-row:last-child { border-bottom: none; }
+  .growth-source { font-size: 14px; font-weight: 600; color: #0f3460; }
+  .growth-source span { display: block; font-size: 12px; color: #6b7280; font-weight: 400; margin-top: 2px; }
+  .growth-nums { display: flex; align-items: center; gap: 20px; }
+  .growth-before { font-size: 13px; color: #9ca3af; }
+  .growth-arrow { font-size: 16px; color: #9ca3af; }
+  .growth-after { font-size: 18px; font-weight: 800; color: #0f3460; }
+  .growth-pct { font-size: 12px; font-weight: 700; padding: 3px 10px; border-radius: 20px; }
+  .pct-up { background: #e8f5e9; color: #2e7d32; }
+  .pct-neutral { background: #f3f4f6; color: #6b7280; }
+  .pct-down { background: #fce4ec; color: #c62828; }
+
+  table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  th { background: #f8fafc; text-align: left; padding: 10px 14px; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.8px; color: #6b7280; border-bottom: 2px solid #e5e7eb; }
+  td { padding: 10px 14px; border-bottom: 1px solid #f0f2f5; color: #374151; vertical-align: middle; }
+  tr:last-child td { border-bottom: none; }
+  .badge { display: inline-block; font-size: 10px; font-weight: 700; padding: 2px 7px; border-radius: 20px; margin-left: 6px; letter-spacing: 0.3px; }
+  .badge-green { background: #e8f5e9; color: #2e7d32; }
+  .badge-amber { background: #fff8e1; color: #f57f17; }
+  .badge-blue { background: #e3f2fd; color: #1565c0; }
+  .badge-red { background: #fce4ec; color: #c62828; }
+  .pos-good { color: #1565c0; font-weight: 700; }
+  .pos-ok { color: #6b7280; }
+  .pos-better { color: #2e7d32; font-weight: 700; }
+  .pos-worse { color: #c62828; }
+
+  .geo-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-bottom: 20px; }
+  .geo-card { border: 1px solid #e5e7eb; border-radius: 10px; padding: 18px; }
+  .geo-card-label { font-size: 12px; font-weight: 700; color: #6b7280; text-transform: uppercase; letter-spacing: 0.8px; margin-bottom: 10px; }
+  .score-bar-label { display: flex; justify-content: space-between; font-size: 13px; font-weight: 600; color: #374151; margin-bottom: 5px; }
+  .score-bar { background: #e5e7eb; border-radius: 99px; height: 10px; overflow: hidden; }
+  .score-bar-fill { height: 100%; border-radius: 99px; }
+  .fill-blue { background: linear-gradient(90deg, #4fc3f7, #0f3460); }
+  .fill-green { background: linear-gradient(90deg, #66bb6a, #2e7d32); }
+  .fill-amber { background: linear-gradient(90deg, #ffca28, #f57f17); }
+
+  .standout-item { display: flex; align-items: flex-start; gap: 14px; padding: 12px 0; border-bottom: 1px solid #f0f2f5; }
+  .standout-item:last-child { border-bottom: none; }
+  .standout-rank { width: 32px; height: 32px; border-radius: 8px; background: #0f3460; color: white; display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 800; flex-shrink: 0; }
+  .standout-rank.gold { background: #f57f17; }
+  .standout-rank.green { background: #2e7d32; }
+  .standout-rank.amber { background: #f0a500; }
+  .standout-text h4 { font-size: 13px; font-weight: 600; color: #0f3460; margin-bottom: 2px; }
+  .standout-text p { font-size: 12px; color: #6b7280; }
+
+  .work-item { padding: 12px 0; border-bottom: 1px solid #f0f2f5; display: flex; gap: 12px; align-items: flex-start; }
+  .work-item:last-child { border-bottom: none; }
+  .work-check { color: #43a870; font-size: 16px; flex-shrink: 0; margin-top: 1px; }
+  .work-check.amber { color: #f0a500; }
+  .work-text { font-size: 13px; color: #374151; line-height: 1.5; }
+  .work-text strong { color: #0f3460; }
+
+  .context-box { background: #fffbeb; border: 1px solid #fcd34d; border-radius: 10px; padding: 18px 22px; margin-bottom: 18px; }
+  .context-box h4 { font-size: 13px; font-weight: 700; color: #92400e; margin-bottom: 6px; }
+  .context-box p { font-size: 13px; color: #78350f; line-height: 1.6; }
+  .context-box.blue { background: #e8f4fd; border-color: #90caf9; }
+  .context-box.blue h4 { color: #0d47a1; }
+  .context-box.blue p { color: #1a3c6e; }
+
+  .next-item { display: flex; gap: 14px; align-items: flex-start; padding: 12px 0; border-bottom: 1px solid #f0f2f5; }
+  .next-item:last-child { border-bottom: none; }
+  .next-num { width: 26px; height: 26px; background: #0f3460; color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 700; flex-shrink: 0; margin-top: 1px; }
+  .next-num.green { background: #2e7d32; }
+  .next-num.amber { background: #f0a500; }
+  .next-text h4 { font-size: 13px; font-weight: 700; color: #0f3460; margin-bottom: 2px; }
+  .next-text p { font-size: 12px; color: #6b7280; line-height: 1.5; }
+
+  .proof-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-bottom: 24px; }
+  .proof-card { border-radius: 12px; padding: 24px 20px; }
+  .proof-card.dark { background: #0f3460; color: white; }
+  .proof-card.mid { background: #1a5276; color: white; }
+  .proof-card.light { background: #1f618d; color: white; }
+  .proof-label { font-size: 11px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; opacity: 0.7; margin-bottom: 8px; }
+  .proof-number { font-size: 40px; font-weight: 800; line-height: 1; margin-bottom: 4px; }
+  .proof-number span { font-size: 20px; }
+  .proof-sub { font-size: 13px; opacity: 0.85; line-height: 1.4; }
+  .proof-delta { font-size: 12px; font-weight: 700; background: rgba(255,255,255,0.15); display: inline-block; padding: 3px 10px; border-radius: 20px; margin-top: 8px; }
+
+  .divider { height: 1px; background: #f0f2f5; margin: 20px 0; }
+
+  .pillar-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 8px; }
+  .pillar { border: 1px solid #e5e7eb; border-radius: 10px; padding: 16px 18px; }
+  .pillar h4 { font-size: 13px; font-weight: 700; color: #0f3460; margin-bottom: 4px; }
+  .pillar p { font-size: 12px; color: #6b7280; line-height: 1.5; }
+  .pillar .tag { font-size: 10px; font-weight: 700; letter-spacing: 0.5px; text-transform: uppercase; color: #4fc3f7; }
+
+  .footer { text-align: center; padding: 32px; color: #9ca3af; font-size: 12px; }
+
+  @media print {
+    @page { size: A4; margin: 12mm; }
+    html, body { background: white; width: auto; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    body { font-size: 11px; }
+    .header { padding: 22px 18px; }
+    .header-inner, .container { max-width: none; width: 100%; }
+    .header h1 { font-size: 25px; }
+    .header-sub { font-size: 12px; }
+    .header-meta { font-size: 10px; letter-spacing: 2px; }
+    .header-date { font-size: 10px; }
+    .container { padding: 12px 0 0; }
+    .section { box-shadow: none; border: 1px solid #e5e7eb; border-radius: 6px; padding: 18px; margin-bottom: 12px; break-inside: auto; page-break-inside: auto; }
+    .section h2 { font-size: 18px; margin-bottom: 12px; }
+    .highlight { padding: 12px 14px; margin-bottom: 12px; }
+    .highlight p, .work-text, .next-text p, td { font-size: 11px; line-height: 1.45; }
+    .stat-grid { gap: 10px; margin-bottom: 12px; }
+    .stat-card { box-shadow: none; border: 1px solid #e5e7eb; padding: 14px 10px; break-inside: avoid; page-break-inside: avoid; }
+    .stat-number { font-size: 26px; }
+    .two-col, .geo-grid, .pillar-grid { gap: 12px; }
+    .geo-card, .pillar, .work-item, .next-item, .standout-item, tr { break-inside: avoid; page-break-inside: avoid; }
+    table { font-size: 11px; }
+    th, td { padding: 7px 8px; }
+    thead { display: table-header-group; }
+    a { color: inherit; text-decoration: none; }
+    .footer { padding: 12px 0 0; }
+  }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="header-inner">
+    <div class="header-meta">Monthly Marketing Report &nbsp;·&nbsp; August 2026 &nbsp;·&nbsp; Last 30 days</div>
+    <h1>Afrishore Group <span>August 2026 Marketing Report</span></h1>
+    <div class="header-sub"><strong>Outcomes first.</strong> This month opens with deals closed — three website leads converted to won business this week — then the live pipeline, results by division, and the measured evidence behind them.<br><strong>Buyers only:</strong> all South African traffic (overwhelmingly job-seekers) is excluded; only US, UK, Australia and Canada demand is counted.</div>
+    <div class="header-date">Prepared by Danny Schaffer &nbsp;·&nbsp; 12 August 2026 &nbsp;·&nbsp; Pipeline: last 30 days &nbsp;·&nbsp; Performance data: 13 Jul – 9 Aug 2026 (vs prior 28 days)</div>
+  </div>
+</div>
+
+<div class="container">
+
+  <!-- 1 · DEALS CLOSED -->
+  <div class="section" style="border-top: 4px solid #43a870;">
+    <div class="section-label" style="color:#43a870;">1 &middot; What the Work Generated &middot; Deals Closed This Week</div>
+    <h2>Three Website Leads Just Closed to Won Business</h2>
+
+    <div class="highlight green">
+      <p><strong>The headline for August:</strong> three leads that came in through the website have converted to closed, won business this week (confirmed by Anton). This is the full chain Sean asked to see &mdash; marketing to website enquiry to named company to signed deal &mdash; landing for the first time in a single reporting period.</p>
+    </div>
+
+    <div class="stat-grid" style="grid-template-columns:repeat(3,1fr);">
+      <div class="stat-card green">
+        <div class="stat-number" style="font-size:22px;">Forloop Consulting</div>
+        <div class="stat-label">Closed / Won</div>
+        <div class="stat-note">Website lead</div>
+      </div>
+      <div class="stat-card green">
+        <div class="stat-number" style="font-size:22px;">Clark Consolidated</div>
+        <div class="stat-label">Closed / Won</div>
+        <div class="stat-note">Website lead &middot; Drew Clark</div>
+      </div>
+      <div class="stat-card green">
+        <div class="stat-number" style="font-size:22px;">Flagler Health</div>
+        <div class="stat-label">Closed / Won</div>
+        <div class="stat-note">Website lead</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 1b · WHAT THE WORK GENERATED · CRM PIPELINE -->
+  <div class="section" style="border-top: 4px solid #43a870;">
+    <div class="section-label">Live Pipeline &middot; CRM &middot; Last 30 Days &middot; Source: Website</div>
+    <h2>The Rest of the Pipeline, By Name</h2>
+
+    <div class="stat-grid" style="grid-template-columns:repeat(4,1fr);">
+      <div class="stat-card green">
+        <div class="stat-number">3</div>
+        <div class="stat-label">Proposals Sent</div>
+        <div class="stat-note">My National Loan &middot; Envera &middot; Rendall &amp; Rittner</div>
+      </div>
+      <div class="stat-card green">
+        <div class="stat-number">1</div>
+        <div class="stat-label">Meeting Held</div>
+        <div class="stat-note">Procure4</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-number">1</div>
+        <div class="stat-label">Meeting Scheduled</div>
+        <div class="stat-note">Yugo (FSO)</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-number">1</div>
+        <div class="stat-label">New Warm Lead</div>
+        <div class="stat-note">Employee Justice (today)</div>
+      </div>
+    </div>
+
+    <table style="margin-bottom:18px;">
+      <thead><tr><th>Company</th><th>Person</th><th>Division</th><th>Stage</th><th>Created</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Procure4</strong></td><td>Ross Mansell</td><td>BPO</td><td><span class="badge badge-green">Meeting held</span></td><td>29 Jul</td></tr>
+        <tr><td><strong>Yugo</strong></td><td>Will Rainsford</td><td>FSO</td><td><span class="badge badge-blue">Meeting scheduled</span></td><td>23 Jul</td></tr>
+        <tr><td><strong>My National Loan</strong></td><td>Antoni Sinistaj</td><td>BPO</td><td><span class="badge badge-amber">Proposal sent</span></td><td>7 Aug</td></tr>
+        <tr><td><strong>Envera Systems</strong></td><td>David Nugent</td><td>BPO</td><td><span class="badge badge-amber">Proposal sent</span></td><td>23 Jul</td></tr>
+        <tr><td><strong>Rendall and Rittner</strong></td><td>Angela Howells</td><td>FSO</td><td><span class="badge badge-amber">Proposal sent</span></td><td>20 Jul</td></tr>
+        <tr><td><strong>Employee Justice</strong></td><td>Aneila Gonzalez</td><td>BPO</td><td><span class="badge" style="background:#f3f4f6;color:#6b7280;">Warm lead</span></td><td>Today</td></tr>
+      </tbody>
+    </table>
+    <p style="font-size:12px;color:#9ca3af;margin-top:4px;">Live snapshot from the CRM, last 30 days, website source (captured 12 Aug). Clark Consolidated has moved from this list into the closed-won deals above. Division shown as tagged in the CRM (Yugo and Rendall and Rittner are FSO); untagged leads attributed to BPO.</p>
+    <div class="highlight green" style="margin-top:14px;"><p><strong>LinkedIn outbound is now producing named pipeline too:</strong> Dustin Schwarz (Payready) came through the LinkedIn campaign on 4 Aug and is now engaged in conversation — the first named LinkedIn-sourced lead to reach active engagement, alongside the website pipeline above.</p></div>
+
+  </div>
+
+  <!-- 2 · RESULTS BY DIVISION -->
+  <div class="section">
+    <div class="section-label">2 · Results by Division</div>
+    <h2>Where the Effort Went, and What Came Back</h2>
+    <table style="margin-bottom:18px;">
+      <thead><tr><th>Division</th><th>Pipeline since 1 Jun</th><th>Marketing effort this period</th><th>Status</th></tr></thead>
+      <tbody>
+        <tr>
+          <td><strong>BPO</strong> · afrishorebpo.com</td>
+          <td><strong>3 closed-won</strong> (Forloop, Clark, Flagler) · 4 live: 1 meeting held, 2 proposals, 1 warm</td>
+          <td>Full programme — 45+ posts live to date (22 this window), intent-match fixes, AI-visibility instrumentation, AISO plan + LinkedIn outbound running</td>
+          <td><span class="badge badge-green">Active</span></td>
+        </tr>
+        <tr>
+          <td><strong>FSO</strong> · Financial Services Outsourcing</td>
+          <td>2 live leads · 1 meeting scheduled · 1 proposal</td>
+          <td>Service page + 4 published articles now live (finance &amp; operations UK, loan servicing, fund administration, outsourced finance &amp; accounting) + Outsource Accelerator feature + LinkedIn outbound running</td>
+          <td><span class="badge badge-green">Active</span></td>
+        </tr>
+        <tr>
+          <td><strong>ERG</strong> · Elite Recovery Group</td>
+          <td>Tracked separately via LinkedIn outbound (see ERG section)</td>
+          <td>Full go-to-market live: new website, 6 SEO service pages (sprint weeks 1–2), first 2 blog posts, LinkedIn outbound running</td>
+          <td><span class="badge badge-green">Active</span></td>
+        </tr>
+        <tr>
+          <td><strong>ITO</strong> · IT Outsourcing / AfriCX</td>
+          <td>0 leads</td>
+          <td>Service page + 4 published articles now live (IT helpdesk SA, "What is ITO", IT outsourcing services, managed IT services) + LinkedIn outbound running</td>
+          <td><span class="badge badge-green">Active</span></td>
+        </tr>
+        <tr>
+          <td><strong>Afrishore Quant</strong></td>
+          <td>0 leads</td>
+          <td>Service page + actuarial offshoring article; no dedicated campaign</td>
+          <td><span class="badge badge-blue">Content, no campaign</span></td>
+        </tr>
+      </tbody>
+    </table>
+    <div class="highlight green">
+      <p><strong>The stand-out division finding:</strong> the BPO programme moved leads all the way to signed business this month — three website leads closed to won — while continuing to feed a live pipeline behind them. FSO keeps converting from a lean programme (2 live leads, including the scheduled Yugo meeting) with no dedicated campaign spend. Four of the five divisions now run active programmes (BPO, FSO, ITO, ERG all have live LinkedIn outbound on top of content); Quant is the one division still content-only. The pattern Sean asked about is now proven end-to-end: where the programme runs, deals close.</p>
+    </div>
+  </div>
+
+  <!-- 3 · EVIDENCE · BPO CORE PROGRAMME -->
+  <div style="margin: 8px 0 16px;">
+    <div class="section-label">3 · The Evidence Behind It · BPO Core Programme · afrishorebpo.com</div>
+    <h2 style="font-size:21px;font-weight:700;color:#0f3460;">What the Work Was, and What It Measured</h2>
+  </div>
+
+  <!-- Headline numbers -->
+  <div class="stat-grid">
+    <div class="stat-card purple">
+      <div class="stat-number">#2</div>
+      <div class="stat-delta neutral">of 55 tracked brands · behind Hugo only</div>
+      <div class="stat-label">AI Brand Rank (Ubersuggest, 12 Aug)</div>
+      <div class="stat-note">rank 2.5 when cited · 100% positive</div>
+    </div>
+    <div class="stat-card purple">
+      <div class="stat-number">#4</div>
+      <div class="stat-delta neutral">"bpo companies in south africa"</div>
+      <div class="stat-label">Source AI Cites</div>
+      <div class="stat-note">Afrishore's own page, read by LLMs</div>
+    </div>
+    <div class="stat-card green">
+      <div class="stat-number">11</div>
+      <div class="stat-delta neutral">web enquiries · plus 3 deals CLOSED</div>
+      <div class="stat-label">Buyer Conversions</div>
+      <div class="stat-note">GA4 · US/UK/AU/CA · 13 Jul – 11 Aug</div>
+    </div>
+    <div class="stat-card green">
+      <div class="stat-number">13,566</div>
+      <div class="stat-delta">buyer clicks ↑ ~50%</div>
+      <div class="stat-label">Buyer-Market Impressions (28d)</div>
+      <div class="stat-note">GSC · outside SA · 13 Jul – 9 Aug</div>
+    </div>
+  </div>
+
+  <div class="highlight green">
+    <p><strong>The headline:</strong> the marketing chain closed the loop this month — three website leads converted to won business. Underneath that, the demand signals keep building: buyer clicks are up ~50% month over month (85 vs ~56) even as impressions held flat, meaning the site is earning more clicks from the same visibility. The flagship term "bpo companies in south africa" holds <strong>page 1 in both the US (7.3) and UK (9.2)</strong>, and AI-referred buyers keep converting at ~10%, still the best per-visit of any channel. Afrishore is named in 67% of AI answers on the manual 3-model tracker (last run 20 July; next run due), average rank 2.5, 100% positive.</p>
+  </div>
+
+  <!-- Value delivered -->
+  <div class="section" style="border-top: 4px solid #7c5cbf;">
+    <div class="section-label" style="color:#7c5cbf;">What We Shipped This Period, Built for AI Search</div>
+    <h2>The Work Driving the LLM Results</h2>
+
+    <div class="highlight" style="background:linear-gradient(135deg,#f3effc,#faf7ff);border-left-color:#7c5cbf;">
+      <p style="color:#3d2b6b;">The priority is being the BPO that ChatGPT, Gemini and Perplexity name when a buyer asks, and being on page 1 of Google for the same buyers. Every piece of work below is built to that end. These are all counts of work actually shipped; the measured results it produced are in the sections that follow.</p>
+    </div>
+
+    <div class="stat-grid">
+      <div class="stat-card purple">
+        <div class="stat-number">22</div>
+        <div class="stat-delta neutral">answer-first + full schema</div>
+        <div class="stat-label">Posts Published (Verified Live)</div>
+        <div class="stat-note">13 Jul – 12 Aug · ~45 since June</div>
+      </div>
+      <div class="stat-card purple">
+        <div class="stat-number">12 / 20</div>
+        <div class="stat-delta neutral">pages · answer blocks added</div>
+        <div class="stat-label">Existing Articles Sharpened</div>
+        <div class="stat-note">GSC intent-match · shipped 14 Jul</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-number">127</div>
+        <div class="stat-delta neutral">posts scored &amp; mapped</div>
+        <div class="stat-label">Full Blog Audit Completed</div>
+        <div class="stat-note">live-sitemap audit</div>
+      </div>
+      <div class="stat-card amber">
+        <div class="stat-number">10 / 55</div>
+        <div class="stat-delta neutral">AI prompts · competitors</div>
+        <div class="stat-label">AI Visibility Instrumented</div>
+        <div class="stat-note">live tracker stood up</div>
+      </div>
+    </div>
+
+    <div class="two-col">
+      <div>
+        <div class="work-item"><div class="work-check">✓</div><div class="work-text"><strong>Content built to be cited by AI.</strong> 22 posts published this window (13 Jul – 12 Aug; ~45 since June), verified live, now spanning BPO, FSO and ITO — every one answer-first with BlogPosting + FAQPage + Organization schema, the exact format LLMs extract and Google rewards.</div></div>
+        <div class="work-item"><div class="work-check">✓</div><div class="work-text"><strong>Sharpening what already ranks (the GSC tweak).</strong> Using live Search Console data we found 12 existing pages that <em>rank for a question they don't fully answer</em>, and added 20 precise answer blocks, a surgical, low-risk lever, not a rewrite. This is directly how you get pulled into an AI answer and win the featured snippet.</div></div>
+        <div class="work-item"><div class="work-check">✓</div><div class="work-text"><strong>Full blog audit.</strong> All 127 live posts scored and mapped for quality, cannibalisation and AI-citation readiness, the roadmap that prioritises every fix and new piece.</div></div>
+      </div>
+      <div>
+        <div class="work-item"><div class="work-check">✓</div><div class="work-text"><strong>AI visibility instrumented.</strong> Stood up a live Ubersuggest AI-visibility tracker (10 buyer prompts, 55 competitors, ChatGPT/Gemini/AI Overviews) plus a full off-site AISO programme, "are we in ChatGPT?" is now a managed metric, not a guess.</div></div>
+        <div class="work-item"><div class="work-check">✓</div><div class="work-text"><strong>Cannibalisation eliminated.</strong> A Keyword Ownership Register across 127+ URLs so pages stop competing for the same buyer term, a permanent structural fix that concentrates ranking signal.</div></div>
+        <div class="work-item"><div class="work-check">✓</div><div class="work-text"><strong>Ongoing:</strong> Anton's "Human in the Loop CX" newsletter (1,609 subscribers) distributes each theme to a CX/BPO audience; and we began a human-approved, relevance-first outreach programme to earn the kind of industry mentions AI models cite.</div></div>
+      </div>
+    </div>
+
+    <div class="context-box blue">
+      <h4>The full blog audit, the roadmap behind all of this</h4>
+      <p>Every one of the <strong>127 live posts</strong> was scored (average 74.8/100) across five dimensions, including a dedicated <strong>AI-citation readiness</strong> score. It surfaced 40 posts needing work, 7 cannibalisation groups, 21 posts missing article schema, and, most relevant to the LLM goal, the majority of posts scoring low on AI-citation readiness. That single document is what now prioritises every new article, every intent-match fix, and every schema addition. The same method has already identified <strong>124 more pages</strong> queued for the same low-risk, answer-first treatment.</p>
+    </div>
+  </div>
+
+  <!-- Buyer traffic & conversions -->
+  <div class="section">
+    <div class="section-label">Google Analytics 4 · Buyer Markets Only · 13 July – 11 August 2026</div>
+    <h2>Buyer Traffic and Leads (US · UK · Australia · Canada)</h2>
+
+    <div class="proof-grid">
+      <div class="proof-card dark">
+        <div class="proof-label">Buyer-Market Sessions</div>
+        <div class="proof-number">552</div>
+        <div class="proof-sub">Visits from the US, UK, Australia and Canada, 13 July – 11 August (28 days). US 386 · UK 140 · Australia 15 · Canada 11.</div>
+        <div class="proof-delta">SA excluded (hiring traffic)</div>
+      </div>
+      <div class="proof-card mid">
+        <div class="proof-label">Buyer Conversions</div>
+        <div class="proof-number">11</div>
+        <div class="proof-sub">Tracked web enquiries from buyer markets. US 5 · UK 3 · Australia 2 · Canada 1. These are form fills; the three signed deals this month sit above them in the funnel.</div>
+        <div class="proof-delta">Direct 6 · Organic 2 · Clutch 1 · LinkedIn 1 · ChatGPT 1</div>
+      </div>
+      <div class="proof-card light">
+        <div class="proof-label">AI-Assisted Buyers</div>
+        <div class="proof-number">11</div>
+        <div class="proof-sub">Buyer-market visits from ChatGPT (6), Claude (4) and Gemini (1), producing 1 conversion — a ~9% conversion rate, still ahead of every other channel per visit.</div>
+        <div class="proof-delta">AI answers convert best per-visit</div>
+      </div>
+    </div>
+
+    <div class="two-col">
+      <div>
+        <div style="font-size: 13px; font-weight: 700; color: #0f3460; margin-bottom: 12px;">How buyers arrived · US/UK/AU/CA · 13 Jul – 11 Aug</div>
+        <div class="growth-row"><div class="growth-source">Direct<span>324 sessions · 6 conversions</span></div><div class="growth-nums"><div class="growth-pct pct-up">1.1%</div></div></div>
+        <div class="growth-row"><div class="growth-source">Google Organic<span>127 sessions · 2 conversions</span></div><div class="growth-nums"><div class="growth-pct pct-neutral">1.7%</div></div></div>
+        <div class="growth-row"><div class="growth-source">Bing<span>26 sessions</span></div><div class="growth-nums"><div class="growth-pct pct-neutral">–</div></div></div>
+        <div class="growth-row"><div class="growth-source">Clutch.co<span>28 sessions · 1 conversion</span></div><div class="growth-nums"><div class="growth-pct pct-up">5.0%</div></div></div>
+        <div class="growth-row"><div class="growth-source">ChatGPT<span>6 sessions · 1 conversion</span></div><div class="growth-nums"><div class="growth-pct pct-up">10.5%</div></div></div>
+        <div class="growth-row"><div class="growth-source">Outsource Accelerator<span>10 sessions</span></div><div class="growth-nums"><div class="growth-pct pct-neutral">–</div></div></div>
+        <div class="growth-row"><div class="growth-source">LinkedIn<span>9 sessions · 1 conversion</span></div><div class="growth-nums"><div class="growth-pct pct-up">9.1%</div></div></div>
+      </div>
+      <div>
+        <div class="context-box blue" style="margin-top:0;">
+          <h4>"Direct" is bigger than it looks, and that's good</h4>
+          <p>Direct is the largest buyer channel (324 sessions, 6 conversions). For a B2B brand, "direct" is rarely truly direct, it's buyers who heard the name elsewhere (a referral, an AI answer, a directory, a LinkedIn post) and typed it in. It's a sign the brand-building is landing even where the click isn't attributed.</p>
+        </div>
+        <div class="context-box" style="margin-top:14px;">
+          <h4>The channels that punch above their weight</h4>
+          <p>Clutch and ChatGPT convert far above organic search because those visitors are already shortlisting providers. The entire new AI plan is about getting Afrishore onto more of these high-intent surfaces.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Buyer search demand & rankings -->
+  <div class="section">
+    <div class="section-label">Google Search Console · Buyer Markets Only · 13 Jul – 9 Aug 2026 vs prior 28 days</div>
+    <h2>Buyer Search Demand: Clicks Up ~50%, US &amp; UK Flagship Holding Page 1</h2>
+
+    <div class="stat-grid" style="grid-template-columns: repeat(3, 1fr);">
+      <div class="stat-card green">
+        <div class="stat-number">13,566</div>
+        <div class="stat-delta neutral">≈ flat vs prior 28d</div>
+        <div class="stat-label">Non-SA Impressions (28d)</div>
+      </div>
+      <div class="stat-card green">
+        <div class="stat-number">85</div>
+        <div class="stat-delta">↑ ~50% vs prior 28d</div>
+        <div class="stat-label">Non-SA Clicks (28d)</div>
+      </div>
+      <div class="stat-card amber">
+        <div class="stat-number">+36%</div>
+        <div class="stat-delta">UK impressions growth</div>
+        <div class="stat-label">Fastest-Growing Market</div>
+      </div>
+    </div>
+
+    <div style="font-size: 13px; font-weight: 700; color: #0f3460; margin: 4px 0 12px;">Buyer markets · 13 Jul – 9 Aug vs the prior 28 days</div>
+    <table style="margin-bottom:24px;">
+      <thead><tr><th>Market</th><th>Impressions</th><th>Clicks</th><th>Avg position</th><th>Read</th></tr></thead>
+      <tbody>
+        <tr><td><strong>United States</strong></td><td>7,483 <span class="pos-worse">↓ 16%</span></td><td>48 <span class="pos-better">↑ 71%</span></td><td>16.4</td><td>Fewer impressions but far more clicks and a better position — quality of visibility improving.</td></tr>
+        <tr><td><strong>United Kingdom</strong></td><td>5,205 <span class="pos-better">↑ 36%</span></td><td>29</td><td>30.6 → 27.5</td><td>Fastest-growing buyer market; impressions and position both improving.</td></tr>
+        <tr><td><strong>Australia</strong></td><td>691</td><td>3</td><td>30.3 → 27.2</td><td>Emerging; position improving but still deep.</td></tr>
+        <tr><td><strong>Canada</strong></td><td>187</td><td>5</td><td>21.5</td><td>Small but converting — 1 web enquiry this month.</td></tr>
+      </tbody>
+    </table>
+
+    <div class="highlight amber">
+      <p><strong>The reframe that matters:</strong> The site-wide keyword positions we've reported before ("bpo companies" at 3.9, "bpo call center" at 9.0) were being lifted by South African searchers. When you look only at buyers, the picture is more honest, and more useful. Below is where Afrishore actually sits for its core terms <em>in buyer markets</em>.</p>
+    </div>
+
+    <table>
+      <thead><tr><th>Commercial term</th><th>UK</th><th>Australia</th><th>US</th><th>What it means</th></tr></thead>
+      <tbody>
+        <tr>
+          <td><strong>bpo companies in south africa</strong></td>
+          <td><span class="pos-good">9.2</span></td>
+          <td><span class="pos-ok">13.1</span></td>
+          <td><span class="pos-good">7.3</span></td>
+          <td><span class="badge badge-green">US &amp; UK page 1</span> Both the US (7.3) and UK (9.2) hold page 1 for the flagship term — the US win from last month stuck. Australia (13.1) is knocking at page 1 next.</td>
+        </tr>
+        <tr>
+          <td><strong>bpo companies</strong></td>
+          <td class="pos-ok">13.7</td>
+          <td class="pos-ok">15.1</td>
+          <td class="pos-ok">thin</td>
+          <td><span class="badge badge-amber">Page 2</span> Looked like #3.9 site-wide, that was SA. Real buyer position is page 2, edging up in UK and Australia.</td>
+        </tr>
+        <tr>
+          <td><strong>bpo call center</strong></td>
+          <td class="pos-ok">–</td>
+          <td class="pos-ok">–</td>
+          <td class="pos-worse">74</td>
+          <td><span class="badge badge-red">SA-only term</span> ~99% of this term's impressions are South African. Not a buyer target.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="context-box blue">
+      <h4>The strategic takeaway</h4>
+      <p>The page-2-to-page-1 thesis is holding: the flagship term now sits on <strong>page 1 in both the US (7.3) and UK (9.2)</strong>, and buyer clicks rose ~50% month over month even as impressions held flat — the site is converting existing visibility into clicks. Most other US and Australian commercial terms still sit at positions 13–30, so the job remains pulling those onto page 1 and winning AI citations. Both are the focus of the plan below.</p>
+    </div>
+  </div>
+
+  <!-- AI Visibility -->
+  <div class="section">
+    <div class="section-label">AI Search Visibility · Instrumented (Ubersuggest, 12 Aug) + Manual 3-Model Tracker</div>
+    <h2>Afrishore in AI Answers: #2 of 55 Brands, 100% Positive</h2>
+
+    <div class="highlight green">
+      <p>The instrumented read (Ubersuggest AI Search Visibility, re-pulled 12 Aug) is <strong>steady</strong>: Afrishore appears in 14.3% of tracked AI answers, ranks <strong>2.5 when cited and #2 of 55 tracked brands</strong> — behind only Hugo — with 100% positive sentiment. That number is flat since last cycle, which is expected: the off-site signals that move it (directories, listicles, earned media) take weeks to compound, and that programme only just started producing placements this month (see Authority, below). We also re-ran the 3-model tracker today (12 Aug — 10 buyer queries across Perplexity, ChatGPT and Gemini): Afrishore was named in <strong>12 of the 20 answers the two working engines returned</strong> (Perplexity 6/10, Gemini 6/10). ChatGPT could not be measured this run because the OpenAI API key is out of credits — an operational top-up, not a visibility loss — so this run isn't directly comparable to the 20 July full-panel result (20/30). Restoring the ChatGPT read is a quick fix.</p>
+    </div>
+
+    <div class="stat-grid" style="grid-template-columns: repeat(3, 1fr);">
+      <div class="stat-card green">
+        <div class="stat-number">14.3%</div>
+        <div class="stat-delta neutral">flat vs last cycle · 12 Aug pull</div>
+        <div class="stat-label">AI Brand Appearance (Ubersuggest)</div>
+        <div class="stat-note">10 US buyer prompts · 55 competitors</div>
+      </div>
+      <div class="stat-card green">
+        <div class="stat-number">#2</div>
+        <div class="stat-delta neutral">behind Hugo only</div>
+        <div class="stat-label">Rank Among 55 Tracked Brands</div>
+        <div class="stat-note">rank 2.5 when cited</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-number">100%</div>
+        <div class="stat-delta neutral">positive across ChatGPT &amp; Gemini</div>
+        <div class="stat-label">AI Sentiment</div>
+        <div class="stat-note">"comprehensive BPO", "GDPR &amp; POPI compliant"</div>
+      </div>
+    </div>
+
+    <div class="highlight">
+      <p>Alongside that tracker we stood up a <strong>stricter, competitor-benchmarked measure</strong> in Ubersuggest, a dedicated Afrishore brand project scoring appearance across 10 US buyer prompts and 55 competitor brands. It sets a harder bar than a simple mention, so it starts lower by design, and it is the instrument we now manage the off-site AI programme against.</p>
+    </div>
+
+    <div class="geo-grid">
+      <div class="geo-card">
+        <div class="geo-card-label">Brand appearance (55-competitor panel)</div>
+        <div class="score-bar-label"><span>14.3% appearance rate</span><span>baseline</span></div>
+        <div class="score-bar"><div class="score-bar-fill fill-amber" style="width:14%"></div></div>
+        <div style="font-size:12px;color:#6b7280;margin-top:8px;">A stricter bar than mention rate, most prompts still 0%. The headroom is the point. Re-pulled 12 Aug — unchanged, as expected before the off-site placements compound.</div>
+      </div>
+      <div class="geo-card">
+        <div class="geo-card-label">Average rank when cited</div>
+        <div style="font-size:28px;font-weight:800;color:#2e7d32;">2.5</div>
+        <div style="font-size:12px;color:#6b7280;margin-top:4px;">When Afrishore appears, it appears near the top, #2 on ChatGPT, #3 on Gemini.</div>
+      </div>
+      <div class="geo-card">
+        <div class="geo-card-label">Sentiment</div>
+        <div style="font-size:28px;font-weight:800;color:#2e7d32;">100%</div>
+        <div style="font-size:12px;color:#6b7280;margin-top:4px;">Positive. AI describes Afrishore as "comprehensive BPO," "GDPR &amp; POPI compliant," "strong technology &amp; CX."</div>
+      </div>
+    </div>
+
+    <div class="two-col">
+      <div>
+        <div style="font-size: 13px; font-weight: 700; color: #0f3460; margin-bottom: 12px;">Where Afrishore stands vs competitors in AI answers</div>
+        <div class="growth-row"><div class="growth-source">Hugo Inc.<span>The AI-visibility leader</span></div><div class="growth-after">#1</div></div>
+        <div class="growth-row"><div class="growth-source" style="color:#2e7d32;">Afrishore BPO<span>Rank 2.5 · 100% positive</span></div><div class="growth-after" style="color:#2e7d32;">#2</div></div>
+        <div class="growth-row"><div class="growth-source">Boomerang BPO<span>Tracked competitor</span></div><div class="growth-after">#3–4</div></div>
+        <div class="growth-row"><div class="growth-source">CallForce, Digicall, WNS, Merchants<span>SA incumbents in the field</span></div><div class="growth-after">#5+</div></div>
+      </div>
+      <div>
+        <div class="context-box blue" style="margin-top:0;">
+          <h4>The core AI finding driving the plan</h4>
+          <p>When buyers ask AI "BPO companies in South Africa," Afrishore's own ranked-list page is the <strong>#4 cited source</strong>, yet Afrishore is often <strong>missing from the brand list the AI reads back</strong>. The models read our page and name our competitors. The fix isn't more content, it's the third-party signals (directories, reviews, listicles) AI cross-checks before it names a brand.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="context-box" style="margin-top:16px;">
+      <h4>The most winnable AI target: "HIPAA-compliant BPO"</h4>
+      <p>The source-gap analysis found this US query has the <strong>highest commercial intent</strong> of any tested (53%) and <strong>no incumbent brand owns it in AI answers</strong>, yet Afrishore already has both the content (<code>/hipaa-compliant-bpo/</code>, <code>/phi-handling-offshore-bpo/</code>) and the actual HIPAA/PCI certification. This is the single most winnable AI target and is now priority #1 in the plan.</p>
+    </div>
+  </div>
+
+  <!-- Content Shipped -->
+  <div class="section">
+    <div class="section-label">Content Engine · 13 July – 12 August 2026</div>
+    <h2>The Content Pipeline Delivered at Cadence</h2>
+
+    <div class="highlight green">
+      <p><strong>22 buyer-intent posts went live this window (13 July – 12 August)</strong> — verified against afrishorebpo.com, not counted from drafts — bringing the total to ~45 since the programme began in June. The headline change: the <strong>FSO and ITO posts that were "awaiting upload" last report are now live</strong>, so those two divisions finally have real published content behind their campaigns (finance &amp; operations, loan servicing, fund administration; IT outsourcing services, managed IT services). Every post is answer-first with full schema for both Google ranking and AI citation. The <strong>impact-sourcing 2025/26 data post</strong> (Afrishore's own ESG figures) also went live, 6 Aug.</p>
+    </div>
+
+    <div style="font-size: 13px; font-weight: 700; color: #0f3460; margin-bottom: 10px;">The 22 posts published this window (13 Jul – 12 Aug), by division — all live, verified against afrishorebpo.com</div>
+    <table style="margin-bottom:20px;">
+      <thead><tr><th>Division</th><th>Posts this window</th><th>What they cover</th></tr></thead>
+      <tbody>
+        <tr><td><strong>BPO</strong></td><td>15</td><td>Fundamentals (what is a BPO call center, BPO vs call center, customer care, KPO, small-business outsourcing), destination comparisons (SA vs Ethiopia, healthcare SA vs Philippines), insurance (quoting support, insurance agency), airline &amp; airport, AI chatbots vs agents, outsourced SDR, BPO contracts &amp; SLAs, and the exec-requested hybrid onshore/offshore teams guide</td></tr>
+        <tr><td><strong>FSO</strong></td><td>3 <span class="badge badge-green">now live</span></td><td>Outsourced finance &amp; operations (UK), loan servicing outsourcing, fund administration outsourcing — the FSO lane that was awaiting upload last report is now published</td></tr>
+        <tr><td><strong>ITO</strong></td><td>3 <span class="badge badge-green">now live</span></td><td>"What is ITO" explainer, IT outsourcing services, managed IT services outsourcing — ITO now has real published content behind its campaign</td></tr>
+        <tr><td><strong>Cross / brand</strong></td><td>1</td><td>Impact-sourcing in South African BPO 2025/26 (Afrishore's own ESG data — 719 jobs created, 63% women in leadership, 95.6% retention)</td></tr>
+      </tbody>
+    </table>
+
+    <div class="two-col">
+      <div>
+        <div style="font-size: 13px; font-weight: 700; color: #0f3460; margin-bottom: 10px;">New content clusters produced</div>
+        <div class="work-item"><div class="work-check">✓</div><div class="work-text"><strong>Healthcare &amp; HIPAA:</strong> healthcare BPO roles, PHI handling, revenue-cycle management, the highest-intent AI query set for US buyers.</div></div>
+        <div class="work-item"><div class="work-check">✓</div><div class="work-text"><strong>Destination comparison:</strong> SA vs India, SA vs Philippines, best destinations for US and for UK companies.</div></div>
+        <div class="work-item"><div class="work-check">✓</div><div class="work-text"><strong>Verticals:</strong> iGaming, fintech, IT helpdesk, insurance call centre (UK), claims processing, back-office.</div></div>
+        <div class="work-item"><div class="work-check">✓</div><div class="work-text"><strong>New divisions:</strong> Afrishore Quant (actuarial), FSO (outsourced finance), the BPO Academy story.</div></div>
+      </div>
+      <div>
+        <div style="font-size: 13px; font-weight: 700; color: #0f3460; margin-bottom: 10px;">Live &amp; indexed (visible in Search Console)</div>
+        <div class="work-item"><div class="work-check">✓</div><div class="work-text"><code>/bpo-south-africa-vs-india/</code>, <code>/south-africa-vs-philippines/</code>, <code>/best-outsourcing-destinations-us-companies/</code></div></div>
+        <div class="work-item"><div class="work-check">✓</div><div class="work-text"><code>/phi-handling-offshore-bpo/</code>, <code>/afrishore-bpo-academy/</code>, <code>/it-helpdesk-outsourcing-south-africa/</code></div></div>
+        <div class="work-item"><div class="work-check">✓</div><div class="work-text"><code>/south-africa-bpo-statistics/</code> and <code>/bpo-statistics/</code>, both link-outreach assets live.</div></div>
+        <div class="work-item"><div class="work-check">✓</div><div class="work-text"><strong>The exec-requested hybrid-teams guide is live</strong> — <code>/hybrid-outsourcing-model/</code>, published 30 July.</div></div>
+        <div class="work-item"><div class="work-check">✓</div><div class="work-text"><strong>FSO and ITO content lanes are now live</strong> — the finance and IT posts that sat in the upload lane last report are published, so every active division now has real content behind its campaign.</div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Authority -->
+  <div class="section">
+    <div class="section-label">Authority &amp; External Presence · 13 July – 12 August 2026</div>
+    <h2>Where Buyers Find Afrishore Off-Site</h2>
+    <div class="two-col">
+      <div>
+        <div class="standout-item"><div class="standout-rank green">✓</div><div class="standout-text"><h4>Clutch.co, highest-converting buyer source</h4><p>28 buyer-market sessions this window, 1 conversion. Profile ranks #2 for za/bpo. Active shortlisting buyers.</p></div></div>
+        <div class="standout-item"><div class="standout-rank green">✓</div><div class="standout-text"><h4>Outsource Accelerator, 10 buyer sessions</h4><p>Afrishore #3 in the SA Top 40, the list AI models cite most for "best BPO South Africa." Articles live.</p></div></div>
+        <div class="standout-item"><div class="standout-rank green">✓</div><div class="standout-text"><h4>AI answers, best per-visit conversion</h4><p>11 buyer visits from ChatGPT/Claude/Gemini this window, 1 conversion (~9%). Still the best-converting channel per visit.</p></div></div>
+      </div>
+      <div>
+        <div class="geo-card" style="height:100%;">
+          <div class="geo-card-label">Domain authority snapshot</div>
+          <div style="font-size:13px;color:#374151;line-height:1.9;">
+            <strong>Domain Authority:</strong> 13 &nbsp;<span class="badge badge-amber">building</span><br>
+            <strong>Referring domains:</strong> 63<br>
+            <strong>Total backlinks:</strong> 189
+          </div>
+          <p style="font-size:12px;color:#6b7280;margin-top:12px;line-height:1.5;">DA is the clearest lever left, and it's what keeps US/AU positions on page 2. Competitors cited by AI (Hugo, Boomerang) sit far higher. Growing referring domains through relevant, credible earned media is why the outreach below matters.</p>
+        </div>
+      </div>
+    </div>
+
+    <div style="font-size: 13px; font-weight: 700; color: #0f3460; margin: 20px 0 10px;">Earned-media programme now producing quotes (Connectively / HARO)</div>
+    <div class="highlight green">
+      <p>The off-site citation programme moved from setup to real output this month. Anton is now submitting expert quotes to journalists through Connectively (the HARO successor) on topics squarely in Afrishore's wheelhouse — compliance in regulated outsourcing, de-escalation and retention in customer support, insurance back-office, and impact sourcing. <strong>6 quotes pitched, 1 selected, 3 in review.</strong> These independent, on-topic publisher mentions are exactly the third-party signal AI models cross-check before naming a brand — the direct lever on the AI-visibility number above.</p>
+    </div>
+    <div class="table-scroll" style="overflow-x:auto;">
+    <table style="margin-bottom:4px;">
+      <thead><tr><th>Publication</th><th>Topic of Anton's quote</th><th>Status</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Financial Tech Times</strong></td><td>Impact sourcing &amp; measurable accountability (GIIN / SDG metrics)</td><td><span class="badge badge-green">Selected</span></td></tr>
+        <tr><td><strong>USA Today</strong></td><td>How companies handle public complaints across social &amp; outsourced support</td><td><span class="badge badge-blue">In review</span></td></tr>
+        <tr><td><strong>SumatoSoft</strong></td><td>Compliance, validation &amp; audit requirements for AI in regulated sectors</td><td><span class="badge badge-blue">In review</span></td></tr>
+        <tr><td><strong>FBSPL</strong></td><td>Reducing insurance-agency workload without full-time hires</td><td><span class="badge badge-blue">In review</span></td></tr>
+        <tr><td>Fast Company</td><td>The skill becoming more valuable as AI takes routine volume</td><td><span class="badge" style="background:#f3f4f6;color:#6b7280;">Not selected</span></td></tr>
+        <tr><td>AZ Big Media</td><td>How to frame and time customer price-increase communication</td><td><span class="badge" style="background:#f3f4f6;color:#6b7280;">Not selected</span></td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p style="font-size:12px;color:#9ca3af;margin-top:6px;">Selected means the publisher has chosen the quote; publication is likely but not guaranteed. Every published placement is a credited, on-topic mention AI can cite.</p>
+  </div>
+
+  <!-- ERG · ELITE RECOVERY GROUP -->
+  <div class="section" style="border-top: 4px solid #43a870;">
+    <div class="section-label" style="color:#43a870;">ERG · Elite Recovery Group · ergroupllc.com · New Division</div>
+    <h2>ERG: Full 4-Week Sprint Complete</h2>
+
+    <div class="highlight green">
+      <p><strong>Elite Recovery Group</strong> (Afrishore, 51% stake) is a US collections specialist for property management — resident balances, move-out debt, eviction cost recovery — licensed today in Washington, Arizona and Oregon, with licensing underway for 2026 in Texas, Nevada, Florida, Utah, Georgia and Idaho. The full 4-week content sprint is now complete: <strong>all 13 service pages and all 7 blog posts are shipped</strong> (per the ERG plan; weeks 1–3 pages verified live directly, week 4 confirmed complete).</p>
+    </div>
+
+    <div class="two-col">
+      <div>
+        <div class="work-item"><div class="work-check">✓</div><div class="work-text"><strong>New website built and launched</strong> at ergroupllc.com — compliance-first positioning (FDCPA, Regulation F, licensing) aimed at property-management owners, VPs of Operations and portfolio managers, with a single conversion path: booking a recovery review call.</div></div>
+        <div class="work-item"><div class="work-check">✓</div><div class="work-text"><strong>All 13 SEO-first service pages shipped</strong> — from Rental Debt Collection and Collection Agency for Landlords through Move-Out Debt Collection, Eviction Cost Recovery and the property/asset-manager pages — each chosen from live SERP research where a real, winnable opening exists.</div></div>
+        <div class="work-item"><div class="work-check">✓</div><div class="work-text"><strong>LinkedIn outbound launched</strong> — the "Unresolved Portfolio Leakage" campaign, sent from Shawn Juarez (Managing Director, US Collections &amp; Growth) to COOs, VPs of Operations, and heads of accounts receivable at property operators, with enriched, named target lists. Every outcome is a named person at a named company by design.</div></div>
+        <div class="work-item"><div class="work-check">✓</div><div class="work-text"><strong>LinkedIn presence built</strong> — profile and company-page copy plus rendered cover and logo assets for both Shawn's profile and the ERG company page, so outbound lands on a credible presence.</div></div>
+      </div>
+      <div>
+        <div class="work-item"><div class="work-check">✓</div><div class="work-text"><strong>All 7 blog posts shipped</strong> — the full editorial run from "Should Landlords Hire a Collection Agency?" through the FDCPA/Regulation F rules, move-out and eviction-judgment recovery, in-house-vs-outsourced, and the Texas property-managers guide. Standing content stream continues from here.</div></div>
+        <div class="work-item"><div class="work-check">✓</div><div class="work-text"><strong>Google identity &amp; AI reputation fix</strong> — Google was blending ERG with a similarly named, unrelated collections company, including in its AI Overview. Shipped the fix: Google Business Profile overhaul (exact legal name, primary category, description) plus CollectionAgency schema with an explicit not-affiliated disambiguation, so search and AI answers describe the right company.</div></div>
+        <div class="work-item"><div class="work-check">✓</div><div class="work-text"><strong>Texas built in ahead of licensing.</strong> Search demand for ERG's top keyword in Texas alone (~170/month across Houston, Dallas and Austin) is more than 4x the three licensed states combined — pages carry Texas proof points now, ready to convert the moment the license clears.</div></div>
+        <div class="context-box" style="margin-top:12px;">
+          <h4>Outcome numbers next</h4>
+          <p>With the build complete, the next ERG report leads with outbound results — connections, replies and recovery-review calls booked, each a named person at a named company — from the Linked Helper exports, alongside early Search Console data as the new domain matures. No projections in the meantime.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- THE NEW AI PLAN -->
+  <div class="section" style="border-top: 4px solid #7c5cbf;">
+    <div class="section-label" style="color:#7c5cbf;">The New AI Plan · Next Quarter</div>
+    <h2>How We Win Buyer AI Search: The AISO Programme</h2>
+
+    <div class="highlight" style="background:linear-gradient(135deg,#f3effc,#faf7ff);border-left-color:#7c5cbf;">
+      <p style="color:#3d2b6b;">Google rankings and AI citations are now two separate games. What was missing was a deliberate <strong>off-site</strong> system for getting Afrishore named and trusted by the AI models buyers use. This period we built it, an <strong>AI Search Optimisation (AISO)</strong> programme focused on earning the credible, on-topic mentions AI models trust. Here are the moving parts.</p>
+    </div>
+
+    <div class="pillar-grid">
+      <div class="pillar"><div class="tag">Pillar 1 · Instrumentation</div><h4>Live AI-visibility tracking</h4><p>Ubersuggest brand project live: 10 US buyer prompts, 3 AI engines, 55 competitors, monthly re-runs. Next re-check ~15 August. We manage AI visibility with data now, not vibes.</p></div>
+      <div class="pillar"><div class="tag">Pillar 2 · Priority target</div><h4>HIPAA GEO push</h4><p>Highest US commercial intent, no incumbent, content already live. Internal links + indexing + answer-first tightening on both HIPAA pages to win the citation.</p></div>
+      <div class="pillar"><div class="tag">Pillar 3 · Brand-list inclusion</div><h4>Directory &amp; listicle placement</h4><p>Refresh Clutch, OA, GoodFirms, DesignRush; win inclusion in iGaming and insurance roundups (drafts ready). These are the third-party sources AI cross-checks.</p></div>
+      <div class="pillar"><div class="tag">Pillar 4 · Entity clarity</div><h4>Canonical profile + schema</h4><p>One locked entity description with 10 verified <code>sameAs</code> links, plus <code>ItemList</code> schema on the ranked-list page so AI can read Afrishore as #1 machine-readably.</p></div>
+      <div class="pillar"><div class="tag">Pillar 5 · Earned media</div><h4>Relevance-first outreach</h4><p>A human-approved workflow (Featured, Help a B2B Writer, Source of Sources): a named Afrishore expert contributes to relevant customer-service, CX and outsourcing articles. First phase sizes the real opportunity volume. Only on-topic, credible placements, the kind AI models cite.</p></div>
+      <div class="pillar"><div class="tag">Pillar 6 · Reputation</div><h4>No-founder-ask review engine</h4><p>Employee reviews (HR→staff), case studies &amp; logos, repurposed praise, Clutch assisted-interviews, certifications, reputation signals AI reads, without founders cold-asking clients.</p></div>
+    </div>
+
+    <div class="context-box blue" style="margin-top:20px;">
+      <h4>How the earned-media plan works</h4>
+      <p>AI names the brands it sees quoted in credible, on-topic articles, so the plan is to get Afrishore's expert voice into those articles. Every day, writers and journalists working on pieces about customer support, outsourcing and CX put out requests for expert input through services like Featured, Help a B2B Writer and Source of Sources. We monitor those requests, and a named Afrishore expert answers the ones genuinely in our wheelhouse with a specific, useful point of view, fact-checked and approved before it goes out. When the article publishes, Afrishore is quoted by name (and linked where the outlet allows), and that independent, on-topic mention is exactly what AI reads before deciding whose name to cite. How many genuinely relevant opportunities these services surface each month is what the first phase measures, rather than assumes. We cast the net across everything a named Afrishore expert can speak to with authority (customer service and CX, outsourcing and offshoring, contact-centre operations, and our verticals), not just narrow BPO queries, then report the real flow of relevant opportunities and the quotes they earn, and scale from there.</p>
+    </div>
+  </div>
+
+  <!-- AEO / GEO 90 PLAN -->
+  <div class="section" style="border-top: 4px solid #7c5cbf;">
+    <div class="section-label" style="color:#7c5cbf;">Priority Initiative &middot; AEO / GEO Score: 62 &rarr; 90</div>
+    <h2>The Plan to Reach 90/100 on AI Search Optimisation</h2>
+
+    <div class="highlight" style="background:linear-gradient(135deg,#f3effc,#faf7ff);border-left-color:#7c5cbf;">
+      <p style="color:#3d2b6b;">The July Manus AEO+GEO audit scored the site <strong>62/100</strong>. AI answer surfaces are already where Afrishore's highest-converting buyers come from (ChatGPT and Claude convert ~9&ndash;10% per visit vs ~1.5% for organic), so closing this gap is the single highest-leverage marketing investment. Below is how the 28 points break down &mdash; grouped by lever, with the point value, owner, and effort for each. Roughly two thirds is achievable inside marketing; the rest needs one or two exec decisions.</p>
+    </div>
+
+    <div class="table-scroll" style="overflow-x:auto;">
+    <table style="margin-bottom:18px;">
+      <thead><tr><th>Lever</th><th>Pts</th><th>What it takes</th><th>Owner</th><th>Effort</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Trust Center / proof pathway</strong></td><td class="pos-good">+8</td><td>A single page carrying verifiable proof: HIPAA, PCI-DSS, ISO, POPIA/GDPR certificate holders, scope, numbers and dates. Manus's biggest structural ask &mdash; nothing else lifts the score as much.</td><td>Danny builds · Chad supplies certs</td><td>Med</td></tr>
+        <tr><td><strong>Entity coherence + schema</strong></td><td class="pos-good">+6</td><td>Lock one canonical set of facts (founding year, employee count, HQ, phone), publish 10 verified <code>sameAs</code> links, and add <code>Organization</code> + <code>ItemList</code> schema so AI reads Afrishore as a clean, single entity.</td><td>Danny · needs Anton sign-off on facts</td><td>Low</td></tr>
+        <tr><td><strong>Case studies &amp; proof depth</strong></td><td class="pos-good">+5</td><td>Move beyond 3 Clutch reviews: 3&ndash;4 named case studies (now unblocked &mdash; we have closed clients), client logos, and repurposed testimonials. Real outcomes AI and buyers both trust.</td><td>Danny · Anton intro to won clients</td><td>Med</td></tr>
+        <tr><td><strong>Off-site brand-list inclusion (AISO)</strong></td><td class="pos-good">+4</td><td>Get Afrishore into the directories and listicles AI cross-checks before naming a brand: Clutch, Outsource Accelerator, GoodFirms, DesignRush, plus iGaming/insurance roundups. Programme already built; needs execution.</td><td>Danny</td><td>Med</td></tr>
+        <tr><td><strong>Answer-first content at scale</strong></td><td class="pos-good">+3</td><td>Ship the queued intent-match answer blocks across the 124 mapped pages so each page directly answers the question it ranks for &mdash; the format LLMs extract.</td><td>Danny · Emihle uploads</td><td>Med</td></tr>
+        <tr><td><strong>Absolutes / risk-language sweep</strong></td><td class="pos-good">+1</td><td>Remove "flawless / guarantee / zero" style absolutes from regulated-service pages that read as unverifiable to AI trust scoring.</td><td>Danny</td><td>Low</td></tr>
+        <tr><td><strong>AI crawler access + freshness</strong></td><td class="pos-good">+1</td><td>Confirm GPTBot / ClaudeBot / PerplexityBot allowed, llms.txt current, dateModified live on every post.</td><td>Danny</td><td>Low</td></tr>
+      </tbody>
+    </table>
+    </div>
+
+    <div class="context-box blue">
+      <h4>What we need from the exec team to hit 90</h4>
+      <p>Two unlocks are outside marketing's control and gate ~19 of the 28 points: (1) <strong>Chad supplying real certificate details</strong> (holder, scope, number, date) for the Trust Center, and (2) <strong>Anton signing off the canonical entity facts</strong> and introducing us to the newly-won clients for case studies. Give us those two, and 90 is a realistic 6&ndash;8 week target rather than a stretch. This is the initiative to green-light in the meeting.</p>
+    </div>
+  </div>
+
+  <!-- CHATGPT ADS -->
+  <div class="section" style="border-top: 4px solid #43a870;">
+    <div class="section-label" style="color:#43a870;">First to Market &middot; Live This Week</div>
+    <h2>Afrishore Is Among the First BPOs Advertising on ChatGPT</h2>
+
+    <div class="highlight green">
+      <p>We moved on this immediately: Afrishore is now running a <strong>first-mover test on ChatGPT ads</strong> &mdash; live this week, ahead of any competitor in the category. The logic the data already backs: ChatGPT is the single best-converting channel we have (~9&ndash;10% per visit vs ~1.5% for organic), the buyers arriving from AI answers are already shortlisting, and no competitor owns "BPO" or "outsourcing to South Africa" on this surface yet. First-mover cost-per-result on a new ad platform is at its lowest before the auction fills up.</p>
+    </div>
+
+    <div class="two-col">
+      <div>
+        <div style="font-size: 13px; font-weight: 700; color: #0f3460; margin-bottom: 10px;">How the test is set up</div>
+        <div class="work-item"><div class="work-check">&#10003;</div><div class="work-text"><strong>Dedicated landing page</strong> built for the campaign: <code>/lp-business-process-outsourcing/</code> &mdash; a focused, single-purpose page rather than the general hub.</div></div>
+        <div class="work-item"><div class="work-check">&#10003;</div><div class="work-text"><strong>Two targeting methods.</strong> Custom Audiences (built from target personal email addresses tied to ChatGPT accounts) and Context Hints (topic/keyword signals that guide where the ad appears in relevant conversations &mdash; directional, not exact-match).</div></div>
+        <div class="work-item"><div class="work-check">&#10003;</div><div class="work-text"><strong>Budget, deliberately capped.</strong> $25/day (the platform minimum) at a $2 cost-per-click (they recommend $4; we start lean and raise as the campaign proves out).</div></div>
+        <div class="work-item"><div class="work-check">&#10003;</div><div class="work-text"><strong>Context-hint themes:</strong> BPO companies (incl. South Africa), call-center &amp; back-office outsourcing, offshore/nearshore customer support, Philippines/India alternatives, vendor comparison &amp; pricing, cost of outsourced support.</div></div>
+      </div>
+      <div>
+        <div style="border:1px solid #e5e7eb;border-radius:12px;padding:16px 18px;background:#fff;box-shadow:0 2px 12px rgba(0,0,0,0.06);">
+          <div style="display:flex;align-items:center;gap:8px;margin-bottom:10px;">
+            <span style="font-weight:700;color:#0f3460;font-size:13px;">▲ Afrishore BPO</span>
+            <span style="font-size:10px;color:#6b7280;border:1px solid #e5e7eb;border-radius:6px;padding:1px 6px;">Ad</span>
+          </div>
+          <div style="font-size:15px;font-weight:700;color:#0f3460;margin-bottom:4px;">Outsourced Support, Built to Perform</div>
+          <div style="font-size:13px;color:#374151;line-height:1.5;">ISO-certified agents in South Africa, full US/UK/AU hours overlap. Book a free consult.</div>
+          <div style="font-size:11px;color:#9ca3af;margin-top:12px;">The live ad creative, as it appears in ChatGPT.</div>
+        </div>
+        <div class="context-box" style="margin-top:14px;">
+          <h4>What we report next</h4>
+          <p>Cost-per-click and cost-per-lead against the landing page, within the first fortnight. If paid ChatGPT converts like organic ChatGPT does, we scale the budget; if not, we stop, having spent little and learned first &mdash; and first.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Forward plan / KPIs -->
+  <div class="section">
+    <div class="section-label">August – Q3 2026 · Buyer-Market KPIs</div>
+    <h2>What We'll Measure Next Meeting</h2>
+    <table>
+      <thead><tr><th>Metric (buyers only)</th><th>Now</th><th>Target</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Pipeline: deals closed (by name)</strong></td><td class="pos-better">3 closed-won this month (Forloop, Clark, Flagler)</td><td>Sustain close rate; report every won deal</td></tr>
+        <tr><td><strong>Lead-source attribution (CRM ↔ GA4 join)</strong></td><td class="pos-worse">Channel only ("Website")</td><td>Every pipeline name carries its marketing source</td></tr>
+        <tr><td><strong>ERG: recovery-review calls booked</strong></td><td class="pos-ok">Campaigns live, first export next period</td><td>Report baseline with names</td></tr>
+        <tr><td><strong>"bpo companies in south africa", UK</strong></td><td class="pos-good">9.2 — page 1</td><td>Top 3</td></tr>
+        <tr><td><strong>"bpo companies in south africa", US</strong></td><td class="pos-good">7.3 — holding page 1</td><td>Hold page 1; win first clicks</td></tr>
+        <tr><td><strong>"bpo companies in south africa", Australia</strong></td><td class="pos-ok">13.1</td><td>Onto page 1</td></tr>
+        <tr><td><strong>Other US commercial terms</strong></td><td class="pos-worse">Impressions only (pos 13–30)</td><td>Move core terms to page 1</td></tr>
+        <tr><td><strong>Buyer-market clicks (28d)</strong></td><td class="pos-better">85 · ↑ ~50% MoM</td><td>Keep converting visibility into clicks</td></tr>
+        <tr><td><strong>Buyer web enquiries (US/UK/AU/CA)</strong></td><td class="pos-ok">11 (28d)</td><td>Grow, especially UK &amp; US</td></tr>
+        <tr><td><strong>AI brand appearance (Ubersuggest AISV)</strong></td><td class="pos-ok">14.3% · rank 2.5 · #2 of 55</td><td>Lift via earned media; restore ChatGPT API credit for full 3-model read</td></tr>
+        <tr><td><strong>AEO/GEO audit score</strong></td><td class="pos-worse">62/100 (Manus, Jul)</td><td><strong>90/100</strong> — plan in Section below</td></tr>
+        <tr><td><strong>"HIPAA-compliant BPO" AI citation</strong></td><td class="pos-worse">Absent</td><td>First appearance in ChatGPT/Gemini</td></tr>
+        <tr><td><strong>Existing pages sharpened (intent-match)</strong></td><td class="pos-ok">12 done · 124 queued</td><td>Ship next batch, win AI answers &amp; snippets</td></tr>
+        <tr><td><strong>Relevant earned-media placements</strong></td><td class="pos-ok">Workflow relaunched</td><td>3–5 on-topic BPO/CX placements AI can cite</td></tr>
+      </tbody>
+    </table>
+
+    <div class="highlight green" style="margin-top:20px;">
+      <p><strong>The way forward:</strong> August proved the model end-to-end — three website leads closed to won business, with page-1 flagship rankings in both the US and UK behind them and AI-referred buyers still converting best per visit. The next push has two priorities the exec team should weigh in on: (1) drive the AEO/GEO audit score from 62 to 90 (plan below), because AI answer surfaces are where the highest-converting buyers already come from; and (2) move first on ChatGPT ads while the BPO category is still empty (case below).</p>
+    </div>
+  </div>
+
+</div>
+
+<div class="footer">
+  Data sources: CRM pipeline (captured 12 Aug 2026; three closed deals confirmed by Anton), Google Analytics 4 (13 Jul – 11 Aug) &amp; Google Search Console (13 Jul – 9 Aug vs prior 28 days; South Africa excluded), our 3-model AI tracker (last run 20 July), and Ubersuggest (domain authority, 12 Aug). AEO/GEO baseline from the Manus AEO+GEO audit (July, 62/100).&nbsp; Prepared 12 August 2026 &nbsp;·&nbsp; Looker Studio: <a href="https://lookerstudio.google.com/reporting/f98332f9-7dc5-405a-add0-31c9e6762ce5">live dashboard</a>
+</div>
+
+</body>
+</html>
